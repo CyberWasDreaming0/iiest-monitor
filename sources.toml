@@ -1,0 +1,140 @@
+# IIEST Monitor — sources to watch.
+#
+# type = "rss"     : any RSS/Atom feed (Google News, PIB, Reddit .rss ...)
+# type = "reddit"  : Reddit JSON listing (subreddit or search URL ending in .json)
+# type = "links"   : scrape a web page and report every NEW link on it
+#                    (good for "Notices", "Announcements", "What's new" pages)
+#
+# category      : groups items on the dashboard
+# require_match : if true, only keep items that mention a keyword from
+#                 [keywords] (use for broad feeds like PIB / MoE / UGC)
+# relevance     : force "high"/"medium" for every item (else scored by keywords)
+# include / exclude : optional regexes on the link URL/text (links type)
+
+[keywords]
+# Direct mentions of the institute -> high relevance
+primary = ["IIEST", "Shibpur", "Indian Institute of Engineering Science and Technology",
+           "BESU", "Bengal Engineering and Science University", "B.E. College", "BE College"]
+# Things that can affect IIEST even without naming it -> medium relevance
+secondary = ["NIRF", "India Rankings", "Institute of National Importance", "NIT Act",
+             "NITSER", "JoSAA", "CSAB", "JEE Main", "GATE", "Centrally Funded Technical",
+             "CFTI", "HEFA", "NAAC", "NBA accreditation", "PM Vidyalaxmi", "PMRF",
+             "Higher Education", "technical education", "Ministry of Education",
+             "UGC", "AICTE", "NEP 2020", "fee hike", "Director appointment"]
+
+# ---------------------------------------------------------------- IIEST itself
+[[source]]
+name = "IIEST — Homepage"
+type = "links"
+category = "IIEST Website"
+relevance = "high"   # everything here is about IIEST
+url = "https://www.iiests.ac.in/"
+
+[[source]]
+name = "IIEST — Notices"
+type = "links"
+category = "IIEST Website"
+relevance = "high"   # everything here is about IIEST
+url = "https://www.iiests.ac.in/IIEST/Notices/"
+
+[[source]]
+name = "IIEST — Tenders"
+type = "links"
+category = "IIEST Website"
+relevance = "high"   # everything here is about IIEST
+url = "https://www.iiests.ac.in/IIEST/Tenders/"
+
+[[source]]
+name = "IIEST — Careers / Recruitment"
+type = "links"
+category = "IIEST Website"
+relevance = "high"   # everything here is about IIEST
+url = "https://www.iiests.ac.in/IIEST/Careers/"
+
+# ---------------------------------------------------------------- News
+[[source]]
+name = "Google News — IIEST Shibpur"
+type = "rss"
+category = "News"
+url = "https://news.google.com/rss/search?q=%22IIEST%22+OR+%22IIEST+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en"
+
+[[source]]
+name = "Google News — BESU / BE College"
+type = "rss"
+category = "News"
+url = "https://news.google.com/rss/search?q=%22Bengal+Engineering+and+Science+University%22+OR+%22BE+College+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en"
+
+[[source]]
+name = "Google News — IIEST (Bengali)"
+type = "rss"
+category = "News"
+url = "https://news.google.com/rss/search?q=%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%AA%E0%A7%81%E0%A6%B0+IIEST&hl=bn&gl=IN&ceid=IN:bn"
+
+# ---------------------------------------------------------------- NIRF
+[[source]]
+name = "NIRF — Homepage"
+type = "links"
+category = "NIRF"
+url = "https://www.nirfindia.org/"
+
+[[source]]
+name = "Google News — NIRF"
+type = "rss"
+category = "NIRF"
+url = "https://news.google.com/rss/search?q=NIRF+ranking&hl=en-IN&gl=IN&ceid=IN:en"
+require_match = true
+
+# ---------------------------------------------------------------- Ministry / regulators
+[[source]]
+name = "PIB — Ministry of Education releases"
+type = "rss"
+category = "MoE / Govt"
+url = "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+require_match = true
+
+[[source]]
+name = "Ministry of Education — Website"
+type = "links"
+category = "MoE / Govt"
+url = "https://www.education.gov.in/"
+require_match = true
+
+[[source]]
+name = "UGC — Website"
+type = "links"
+category = "MoE / Govt"
+url = "https://www.ugc.gov.in/"
+require_match = true
+
+[[source]]
+name = "AICTE — Website"
+type = "links"
+category = "MoE / Govt"
+url = "https://www.aicte-india.org/"
+require_match = true
+
+[[source]]
+name = "JoSAA — Website"
+type = "links"
+category = "Admissions"
+url = "https://josaa.nic.in/"
+
+[[source]]
+name = "Google News — Lok Sabha / Rajya Sabha questions on IIEST"
+type = "rss"
+category = "MoE / Govt"
+url = "https://news.google.com/rss/search?q=IIEST+%28Parliament+OR+%22Lok+Sabha%22+OR+%22Rajya+Sabha%22+OR+Ministry%29&hl=en-IN&gl=IN&ceid=IN:en"
+
+# ---------------------------------------------------------------- Reddit
+[[source]]
+name = "r/IIEST — new posts"
+type = "reddit"
+category = "Reddit"
+relevance = "high"
+url = "https://www.reddit.com/r/IIEST/new.json?limit=50"
+
+[[source]]
+name = "Reddit — IIEST mentions elsewhere"
+type = "reddit"
+category = "Reddit"
+url = "https://www.reddit.com/search.json?q=IIEST+OR+%22IIEST+Shibpur%22&sort=new&limit=50"

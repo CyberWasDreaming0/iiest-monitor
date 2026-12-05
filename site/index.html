@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIEST Monitor</title>
+<style>
+  :root { --bg:#0b0f14; --panel:#121820; --line:#1f2a36; --text:#d7e0ea; --dim:#7d8b9a;
+          --high:#ff5d5d; --med:#ffad3b; --accent:#3fb6ff; --ok:#3ddc84; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { display:flex; align-items:center; gap:16px; padding:14px 20px; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:2; flex-wrap:wrap; }
+  h1 { font-size:17px; margin:0; letter-spacing:.04em; }
+  h1 .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--ok); margin-right:8px; box-shadow:0 0 8px var(--ok); animation:pulse 2s infinite; }
+  @keyframes pulse { 50% { opacity:.35; } }
+  .meta { color:var(--dim); font-size:12px; }
+  input[type=search] { margin-left:auto; background:var(--panel); border:1px solid var(--line); color:var(--text); padding:7px 10px; border-radius:6px; width:260px; }
+  main { display:grid; grid-template-columns:240px 1fr; gap:0; min-height:calc(100vh - 56px); }
+  aside { border-right:1px solid var(--line); padding:16px; }
+  aside h2 { font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--dim); margin:18px 0 8px; }
+  aside h2:first-child { margin-top:0; }
+  .chip { display:flex; justify-content:space-between; width:100%; text-align:left; background:none; border:1px solid transparent; color:var(--text); padding:6px 8px; border-radius:6px; cursor:pointer; font:inherit; }
+  .chip:hover { background:var(--panel); }
+  .chip.on { background:var(--panel); border-color:var(--accent); }
+  .chip .n { color:var(--dim); font-variant-numeric:tabular-nums; }
+  .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; padding:16px 20px 0; }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .stat b { display:block; font-size:22px; font-variant-numeric:tabular-nums; }
+  .stat span { color:var(--dim); font-size:12px; }
+  #feed { padding:16px 20px; display:flex; flex-direction:column; gap:8px; }
+  .item { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--line); border-radius:6px; padding:10px 14px; }
+  .item.high { border-left-color:var(--high); }
+  .item.medium { border-left-color:var(--med); }
+  .item.new { box-shadow:0 0 0 1px var(--accent) inset; }
+  .item a { color:var(--text); text-decoration:none; font-weight:600; }
+  .item a:hover { color:var(--accent); }
+  .item .sub { color:var(--dim); font-size:12px; margin-top:3px; display:flex; gap:10px; flex-wrap:wrap; }
+  .item .sum { color:#a9b6c3; font-size:13px; margin-top:5px; }
+  .tag { font-size:11px; padding:1px 7px; border-radius:10px; background:#1b2531; color:var(--dim); }
+  .tag.new { background:var(--accent); color:#001; font-weight:700; }
+  .src { display:flex; align-items:center; gap:7px; font-size:12px; padding:3px 0; color:var(--dim); }
+  .src i { width:7px; height:7px; border-radius:50%; flex:none; background:var(--ok); }
+  .src.bad i { background:var(--high); }
+  .empty { color:var(--dim); padding:40px; text-align:center; }
+  button.link { background:none; border:none; color:var(--accent); cursor:pointer; padding:0; font:inherit; font-size:12px; }
+  @media (max-width:800px) { main { grid-template-columns:1fr; } aside { border-right:none; border-bottom:1px solid var(--line); }
+    .stats { grid-template-columns:repeat(2,1fr); } input[type=search] { width:100%; margin-left:0; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="dot"></span>IIEST MONITOR</h1>
+  <span class="meta" id="updated">loading…</span>
+  <input type="search" id="q" placeholder="Search titles, keywords…">
+</header>
+<main>
+  <aside>
+    <h2>Category</h2><div id="cats"></div>
+    <h2>Relevance</h2><div id="rels"></div>
+    <h2>Sources <button class="link" id="markread">mark all read</button></h2><div id="srcs"></div>
+  </aside>
+  <section>
+    <div class="stats" id="stats"></div>
+    <div id="feed"></div>
+  </section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
+const ago = iso => { if (!iso) return ""; const s = (Date.now() - new Date(iso)) / 1000;
+  return s < 3600 ? Math.max(1, Math.round(s/60)) + "m ago" : s < 86400 ? Math.round(s/3600) + "h ago" : Math.round(s/86400) + "d ago"; };
+const state = { cat:"All", rel:"All", q:"" };
+const lastVisit = localStorage.getItem("iiestLastVisit") || "";
+let data = { items:[], sources:[] };
+
+function chips(el, values, key) {
+  el.innerHTML = values.map(([v, n]) =>
+    `<button class="chip ${state[key]===v?"on":""}" data-v="${esc(v)}">${esc(v)}<span class="n">${n}</span></button>`).join("");
+  el.onclick = e => { const b = e.target.closest(".chip"); if (b) { state[key] = b.dataset.v; render(); } };
+}
+function count(list, f) { const m = new Map(); list.forEach(i => m.set(f(i), (m.get(f(i))||0)+1)); return m; }
+
+function render() {
+  const items = data.items;
+  const cats = count(items, i => i.category);
+  chips($("#cats"), [["All", items.length], ...[...cats].sort((a,b)=>b[1]-a[1])], "cat");
+  const rels = count(items, i => i.relevance);
+  chips($("#rels"), [["All", items.length], ["high", rels.get("high")||0], ["medium", rels.get("medium")||0]], "rel");
+
+  const q = state.q.toLowerCase();
+  const shown = items.filter(i => (state.cat==="All" || i.category===state.cat)
+    && (state.rel==="All" || i.relevance===state.rel)
+    && (!q || `${i.title} ${i.summary} ${i.keywords} ${i.source}`.toLowerCase().includes(q)));
+
+  const day = Date.now() - 86400e3, week = Date.now() - 7*86400e3;
+  const fresh = items.filter(i => i.first_seen > lastVisit).length;
+  $("#stats").innerHTML = [
+    [fresh, "new since last visit"], [items.filter(i => new Date(i.first_seen) > day).length, "last 24 hours"],
+    [items.filter(i => i.relevance==="high" && new Date(i.first_seen) > week).length, "direct IIEST mentions (7d)"],
+    [data.sources.filter(s => !s.last_error).length + "/" + data.sources.length, "sources healthy"],
+  ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+
+  $("#feed").innerHTML = shown.slice(0, 400).map(i => {
+    const isNew = lastVisit && i.first_seen > lastVisit;
+    return `<div class="item ${i.relevance} ${isNew?"new":""}">
+      <a href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="sub">${isNew?'<span class="tag new">NEW</span>':""}<span class="tag">${esc(i.category)}</span>
+        <span>${esc(i.source)}</span><span title="${esc(i.first_seen)}">seen ${ago(i.first_seen)}</span>
+        ${i.published?`<span>published ${ago(i.published)}</span>`:""}${i.extra?`<span>${esc(i.extra)}</span>`:""}
+        ${i.keywords?`<span>🔑 ${esc(i.keywords)}</span>`:""}</div>
+      ${i.summary?`<div class="sum">${esc(i.summary.slice(0,260))}</div>`:""}</div>`;
+  }).join("") || `<div class="empty">Nothing here yet.</div>`;
+
+  $("#srcs").innerHTML = data.sources.map(s =>
+    `<div class="src ${s.last_error?"bad":""}" title="${esc(s.last_error || "OK · last success " + s.last_ok)}"><i></i>${esc(s.name)}</div>`).join("");
+}
+
+$("#q").oninput = e => { state.q = e.target.value; render(); };
+$("#markread").onclick = () => { localStorage.setItem("iiestLastVisit", new Date().toISOString()); location.reload(); };
+
+fetch("data.json", { cache:"no-store" }).then(r => r.json()).then(d => {
+  data = d;
+  $("#updated").textContent = "updated " + ago(d.generated) + " · checked every 30 min";
+  render();
+  if (!lastVisit) localStorage.setItem("iiestLastVisit", d.generated);
+}).catch(() => { $("#updated").textContent = "no data yet — run python -m monitor"; });
+</script>
+</body>
+</html>
