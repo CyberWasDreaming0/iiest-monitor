@@ -1,6 +1,34 @@
 {
- "generated": "2026-12-14T05:12:30+00:00",
+ "generated": "2026-12-14T23:05:20+00:00",
  "items": [
+  {
+   "id": "a5f37e43dc9cc7d4",
+   "source": "Google News — NIRF",
+   "category": "NIRF",
+   "title": "NIRF Rankings 2026 Delayed: Why Madras HC Ordered Stay for 4 Categories Till Dec 21? - Shiksha.com",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZWg2ZlJXVkVwRFRSeUJ2a05ydmx3Qm9oNXFiT1FYTjVXbjNYbHd2WEMxWVQzamVBR0k2NnBGbUh5OXBQaDhKWlRIXzB5SlJHSWJaVXA5MTQwSlJKbm1SRjNMWlU3LVM0aXNkOEdGaEJFVmJ1Y1RxQjVsS0NaTnZBZjVKSk8zRjBhbWwtZlo0a3ppQnJwMjUweXcxeWY2SEtRZF8ya2JOZkNpcVNKRDNPeVdGLXlsdW91UWpqNWhreXNkN3A5UWVZTlZ5V0lCdw?oc=5",
+   "summary": "NIRF Rankings 2026 Delayed: Why Madras HC Ordered Stay for 4 Categories Till Dec 21? Shiksha.com",
+   "extra": null,
+   "published": "2026-12-14T06:49:00+00:00",
+   "first_seen": "2026-12-14T23:04:56+00:00",
+   "relevance": "medium",
+   "keywords": "NIRF",
+   "baseline": 0
+  },
+  {
+   "id": "ae93dec673fc9308",
+   "source": "Google News — NIRF",
+   "category": "NIRF",
+   "title": "What is a Good NIRF Ranking? Check Good NIRF Rank for Colleges - Shiksha.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnIzcmhUb1IyNXgwS3k5NHVwNjYzeG1ITVhiU0ZNc2xrYkdRZklqWjRCNlh4anViSDhpdWZpMjI5MEtPU3BxQ1VIOFp6Ym1vRDRRVV8tZ2swRGtYM2pmeEdweWsyakpnSVV1ekRuMkd5cGtMNHdGbEZlZmI3SEV4LTBwR0s4QlRObzVuUVdTYw?oc=5",
+   "summary": "What is a Good NIRF Ranking? Check Good NIRF Rank for Colleges Shiksha.com",
+   "extra": null,
+   "published": "2026-09-14T07:00:00+00:00",
+   "first_seen": "2026-12-14T23:04:56+00:00",
+   "relevance": "medium",
+   "keywords": "NIRF",
+   "baseline": 0
+  },
   {
    "id": "ae33079739d9e37a",
    "source": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
@@ -4711,8 +4739,8 @@
    "name": "JoSAA — Website",
    "category": "Admissions",
    "url": "https://josaa.nic.in/",
-   "last_run": "2026-12-14T05:12:12+00:00",
-   "last_ok": "2026-12-14T05:12:12+00:00",
+   "last_run": "2026-12-14T23:05:02+00:00",
+   "last_ok": "2026-12-14T23:05:02+00:00",
    "last_error": null,
    "last_count": 23
   },
@@ -4720,8 +4748,8 @@
    "name": "IIEST — Careers / Recruitment",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Careers/",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -4729,8 +4757,8 @@
    "name": "IIEST — Homepage",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -4738,8 +4766,8 @@
    "name": "IIEST — Notices",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Notices/",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 3
   },
@@ -4747,8 +4775,8 @@
    "name": "IIEST — Tenders",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Tenders/",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -4756,7 +4784,7 @@
    "name": "AICTE — Website",
    "category": "MoE / Govt",
    "url": "https://www.aicte-india.org/",
-   "last_run": "2026-12-14T05:12:12+00:00",
+   "last_run": "2026-12-14T23:05:02+00:00",
    "last_ok": null,
    "last_error": "HTTPSConnectionPool(host='www.aicte-india.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.aicte-india.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
    "last_count": null
@@ -4765,8 +4793,8 @@
    "name": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
    "category": "MoE / Govt",
    "url": "https://news.google.com/rss/search?q=IIEST+%28Parliament+OR+%22Lok+Sabha%22+OR+%22Rajya+Sabha%22+OR+Ministry%29&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-14T05:12:12+00:00",
-   "last_ok": "2026-12-14T05:12:12+00:00",
+   "last_run": "2026-12-14T23:05:02+00:00",
+   "last_ok": "2026-12-14T23:05:02+00:00",
    "last_error": null,
    "last_count": 47
   },
@@ -4774,7 +4802,7 @@
    "name": "Ministry of Education — Website",
    "category": "MoE / Govt",
    "url": "https://www.education.gov.in/",
-   "last_run": "2026-12-14T05:12:11+00:00",
+   "last_run": "2026-12-14T23:05:00+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.education.gov.in/",
    "last_count": null
@@ -4783,7 +4811,7 @@
    "name": "PIB — Ministry of Education releases",
    "category": "MoE / Govt",
    "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-   "last_run": "2026-12-14T05:12:11+00:00",
+   "last_run": "2026-12-14T23:05:00+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
    "last_count": null
@@ -4792,8 +4820,8 @@
    "name": "UGC — Website",
    "category": "MoE / Govt",
    "url": "https://www.ugc.gov.in/",
-   "last_run": "2026-12-14T05:12:11+00:00",
-   "last_ok": "2026-12-14T05:12:11+00:00",
+   "last_run": "2026-12-14T23:05:00+00:00",
+   "last_ok": "2026-12-14T23:05:00+00:00",
    "last_error": null,
    "last_count": 111
   },
@@ -4801,8 +4829,8 @@
    "name": "Google News — NIRF",
    "category": "NIRF",
    "url": "https://news.google.com/rss/search?q=NIRF+ranking&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -4810,8 +4838,8 @@
    "name": "NIRF — Homepage",
    "category": "NIRF",
    "url": "https://www.nirfindia.org/",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 4
   },
@@ -4819,8 +4847,8 @@
    "name": "Google News — BESU / BE College",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22Bengal+Engineering+and+Science+University%22+OR+%22BE+College+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 12
   },
@@ -4828,17 +4856,17 @@
    "name": "Google News — IIEST (Bengali)",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%AA%E0%A7%81%E0%A6%B0+IIEST&hl=bn&gl=IN&ceid=IN:bn",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
-   "last_count": 59
+   "last_count": 62
   },
   {
    "name": "Google News — IIEST Shibpur",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22IIEST%22+OR+%22IIEST+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-14T05:12:05+00:00",
-   "last_ok": "2026-12-14T05:12:05+00:00",
+   "last_run": "2026-12-14T23:04:56+00:00",
+   "last_ok": "2026-12-14T23:04:56+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -4846,7 +4874,7 @@
    "name": "Reddit — IIEST mentions elsewhere",
    "category": "Reddit",
    "url": "https://www.reddit.com/search.json?q=IIEST+OR+%22IIEST+Shibpur%22&sort=new&limit=50",
-   "last_run": "2026-12-14T05:12:30+00:00",
+   "last_run": "2026-12-14T23:05:20+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
@@ -4855,7 +4883,7 @@
    "name": "r/IIEST — new posts",
    "category": "Reddit",
    "url": "https://www.reddit.com/r/IIEST/new.json?limit=50",
-   "last_run": "2026-12-14T05:12:28+00:00",
+   "last_run": "2026-12-14T23:05:18+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
