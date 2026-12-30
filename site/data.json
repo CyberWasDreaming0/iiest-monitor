@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-30T15:42:11+00:00",
+ "generated": "2026-12-30T21:45:32+00:00",
  "items": [
+  {
+   "id": "1454a0f884a4cb74",
+   "source": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
+   "category": "MoE / Govt",
+   "title": "8th International Conference on Energy, Power and Environment (ICEPE 2026) inaugurated at IIEST, Shibpur - Press Information Bureau",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdndUT2J1SUJHWTRUUS1sSTJuckVVbUpXdHEwSFJtV0t2VG51cVVZT0Mzd1I3MnFxVVhhU0Mxc2laR0xnaFJkaEdfY0J2UEhodHBXV1V6UE5BeUd6V0ZFMndlLUxiTGxj?oc=5",
+   "summary": "8th International Conference on Energy, Power and Environment (ICEPE 2026) inaugurated at IIEST, Shibpur Press Information Bureau",
+   "extra": null,
+   "published": "2026-12-21T08:00:00+00:00",
+   "first_seen": "2026-12-30T21:45:17+00:00",
+   "relevance": "high",
+   "keywords": "IIEST, Shibpur",
+   "baseline": 0
+  },
+  {
+   "id": "ca9564aa50a28fc6",
+   "source": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
+   "category": "MoE / Govt",
+   "title": "Karnataka BJP leader's appointment as IIEST-Shibpur board chairperson draws criticism from teachers - Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZlp0WXhtRFFCWUZOOUQ5VUpRWVlRNHpRMGZMT3lYX1FsQzJvWTdMMWtLSnpXb2IxMlE4M0tJVUVFU1MwMWl2VUQ3X3RiRVdCSkFPY2VEWHc4cFp1aTRrZmxQTTF4MUstaUctRzB1RVZmbmV3ZVAyQk9Kajl3b2piYTM5TDlGb2d6WHN0MWpOek9nSVZ5M1BMUVZmX09OcldXNHZkQXZtLXROQllyU1h3OTZjZ3NGUnNzMFkxYmpHNTlJc3JvQ002LUdOWUdFTGh3YnJrdGNSWHdibldmSzQ0T3JId01nRmPSAewBQVVfeXFMUDI5Z2hjalR5MElQVHBLSzRZOVlZY0FKQUd2VlV6QkpITndwbWtIMExPbFZPbGhkT2I1aUs5SzFhSUVWcmZheTZlemFsMDdQdkoxbXNWQU9BRmpYVm1xX2t4YWNlaC1SQWxIanJLSVhBazI4c3RYR2RtbFpIMktHMWFyeFhDTVZ2ZXRhMGFyWDU5RXdOdUVrdXZ6NkNpMDFoNDJHd0hyYlpwaTRBaUQwZWd5MmlGQVNjX28yeDVrYWlZaWJKS0tYSDMtN3YwQ1JPcENFLVJndFVrR2ZkXzVuODExb0NxbmtibVJKV2E?oc=5",
+   "summary": "Karnataka BJP leader's appointment as IIEST-Shibpur board chairperson draws criticism from teachers Telegraph India",
+   "extra": null,
+   "published": "2023-09-05T07:00:00+00:00",
+   "first_seen": "2026-12-30T21:45:17+00:00",
+   "relevance": "high",
+   "keywords": "IIEST, Shibpur",
+   "baseline": 0
+  },
+  {
+   "id": "d0f97fbeb8eef966",
+   "source": "Google News — IIEST Shibpur",
+   "category": "News",
+   "title": "8th International Conference on Energy, Power and Environment (ICEPE 2026) inaugurated at IIEST, Shibpur - Press Information Bureau",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdndUT2J1SUJHWTRUUS1sSTJuckVVbUpXdHEwSFJtV0t2VG51cVVZT0Mzd1I3MnFxVVhhU0Mxc2laR0xnaFJkaEdfY0J2UEhodHBXV1V6UE5BeUd6V0ZFMndlLUxiTGxj?oc=5",
+   "summary": "8th International Conference on Energy, Power and Environment (ICEPE 2026) inaugurated at IIEST, Shibpur Press Information Bureau",
+   "extra": null,
+   "published": "2026-12-21T08:00:00+00:00",
+   "first_seen": "2026-12-30T21:45:08+00:00",
+   "relevance": "high",
+   "keywords": "IIEST, Shibpur",
+   "baseline": 0
+  },
   {
    "id": "ed6d4aa3e4c932ee",
    "source": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
@@ -5985,8 +6027,8 @@
    "name": "JoSAA — Website",
    "category": "Admissions",
    "url": "https://josaa.nic.in/",
-   "last_run": "2026-12-30T15:41:58+00:00",
-   "last_ok": "2026-12-30T15:41:58+00:00",
+   "last_run": "2026-12-30T21:45:17+00:00",
+   "last_ok": "2026-12-30T21:45:17+00:00",
    "last_error": null,
    "last_count": 23
   },
@@ -5994,8 +6036,8 @@
    "name": "IIEST — Careers / Recruitment",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Careers/",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6003,8 +6045,8 @@
    "name": "IIEST — Homepage",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6012,8 +6054,8 @@
    "name": "IIEST — Notices",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Notices/",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 3
   },
@@ -6021,8 +6063,8 @@
    "name": "IIEST — Tenders",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Tenders/",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6030,7 +6072,7 @@
    "name": "AICTE — Website",
    "category": "MoE / Govt",
    "url": "https://www.aicte-india.org/",
-   "last_run": "2026-12-30T15:41:58+00:00",
+   "last_run": "2026-12-30T21:45:17+00:00",
    "last_ok": null,
    "last_error": "HTTPSConnectionPool(host='www.aicte-india.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.aicte-india.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
    "last_count": null
@@ -6039,8 +6081,8 @@
    "name": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
    "category": "MoE / Govt",
    "url": "https://news.google.com/rss/search?q=IIEST+%28Parliament+OR+%22Lok+Sabha%22+OR+%22Rajya+Sabha%22+OR+Ministry%29&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-30T15:41:58+00:00",
-   "last_ok": "2026-12-30T15:41:58+00:00",
+   "last_run": "2026-12-30T21:45:17+00:00",
+   "last_ok": "2026-12-30T21:45:17+00:00",
    "last_error": null,
    "last_count": 48
   },
@@ -6048,7 +6090,7 @@
    "name": "Ministry of Education — Website",
    "category": "MoE / Govt",
    "url": "https://www.education.gov.in/",
-   "last_run": "2026-12-30T15:41:56+00:00",
+   "last_run": "2026-12-30T21:45:15+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.education.gov.in/",
    "last_count": null
@@ -6057,7 +6099,7 @@
    "name": "PIB — Ministry of Education releases",
    "category": "MoE / Govt",
    "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-   "last_run": "2026-12-30T15:41:56+00:00",
+   "last_run": "2026-12-30T21:45:14+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
    "last_count": null
@@ -6066,8 +6108,8 @@
    "name": "UGC — Website",
    "category": "MoE / Govt",
    "url": "https://www.ugc.gov.in/",
-   "last_run": "2026-12-30T15:41:56+00:00",
-   "last_ok": "2026-12-30T15:41:56+00:00",
+   "last_run": "2026-12-30T21:45:15+00:00",
+   "last_ok": "2026-12-30T21:45:15+00:00",
    "last_error": null,
    "last_count": 111
   },
@@ -6075,8 +6117,8 @@
    "name": "Google News — NIRF",
    "category": "NIRF",
    "url": "https://news.google.com/rss/search?q=NIRF+ranking&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -6084,8 +6126,8 @@
    "name": "NIRF — Homepage",
    "category": "NIRF",
    "url": "https://www.nirfindia.org/",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 4
   },
@@ -6093,26 +6135,26 @@
    "name": "Google News — BESU / BE College",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22Bengal+Engineering+and+Science+University%22+OR+%22BE+College+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
-   "last_count": 12
+   "last_count": 13
   },
   {
    "name": "Google News — IIEST (Bengali)",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%AA%E0%A7%81%E0%A6%B0+IIEST&hl=bn&gl=IN&ceid=IN:bn",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
-   "last_count": 62
+   "last_count": 63
   },
   {
    "name": "Google News — IIEST Shibpur",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22IIEST%22+OR+%22IIEST+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2026-12-30T15:41:47+00:00",
-   "last_ok": "2026-12-30T15:41:47+00:00",
+   "last_run": "2026-12-30T21:45:08+00:00",
+   "last_ok": "2026-12-30T21:45:08+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -6120,7 +6162,7 @@
    "name": "Reddit — IIEST mentions elsewhere",
    "category": "Reddit",
    "url": "https://www.reddit.com/search.json?q=IIEST+OR+%22IIEST+Shibpur%22&sort=new&limit=50",
-   "last_run": "2026-12-30T15:42:11+00:00",
+   "last_run": "2026-12-30T21:45:32+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
@@ -6129,7 +6171,7 @@
    "name": "r/IIEST — new posts",
    "category": "Reddit",
    "url": "https://www.reddit.com/r/IIEST/new.json?limit=50",
-   "last_run": "2026-12-30T15:42:11+00:00",
+   "last_run": "2026-12-30T21:45:31+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
