@@ -1,6 +1,48 @@
 {
- "generated": "2027-01-02T01:24:46+00:00",
+ "generated": "2027-01-02T08:00:13+00:00",
  "items": [
+  {
+   "id": "d4f7cb1f284d4d97",
+   "source": "Google News — NIRF",
+   "category": "NIRF",
+   "title": "Why NIRF 2026 rankings are still not out: Education Ministry explains - The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFlBQ3hhYlRmTEJhRHZPc3dyTDdkd29YY0NnOE9keVkwczdXU0VkWDlQZHowYzhzdlpPclBBYlZ4aTEtVHNaU0xISTF4a1YxTWEwZGRtazN5YTZZTGoyZXVWQ1dyT0hRNFlZbUVrMmdpTnNtTkp6eVJsR3JKLXBybjFUVFh1QWRPRF8wQXk0Wk44aGxlbmpOSzlWSFNIRGhJN21ULXhpN3g?oc=5",
+   "summary": "Why NIRF 2026 rankings are still not out: Education Ministry explains The Indian Express",
+   "extra": null,
+   "published": "2026-12-11T08:00:00+00:00",
+   "first_seen": "2027-01-02T07:59:49+00:00",
+   "relevance": "medium",
+   "keywords": "NIRF",
+   "baseline": 0
+  },
+  {
+   "id": "65f57aa8583722e9",
+   "source": "Google News — IIEST Shibpur",
+   "category": "News",
+   "title": "M.Tech. in Information Technology at IIEST Shibpur: Placements, Fees, Admission & Eligibility - Shiksha.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVGZubTJMRzJVS3BVLXZYbHdjTk10V1JMYmcwNXhzUGI0OE1hOGcxQXFHd3dRN1FqdjZxRFItRnl6SUxXQU9QSzMzTjMxS0twX0VhVUlsXy1EbTlhNnFCM0t3T2FySm1sbjdWRGR0NFhVZUJiT2ExcURpdktwNmFWR3RSMHdCbE9MZWZkYVlJMW9PQmYwZUVDbTZtVEFsVzQ1ZEdZSkdpdTFhTEhzTUFPREhjekFBN2FkTzV2eGJOUGV0dWZ0RHBMZkVwOE9fV3hFT21QUmJyQldSLVU3V0FBRGkxZGJRTHFCeWdCdldjWlg2Zw?oc=5",
+   "summary": "M.Tech. in Information Technology at IIEST Shibpur: Placements, Fees, Admission & Eligibility Shiksha.com",
+   "extra": null,
+   "published": "2020-11-04T10:11:12+00:00",
+   "first_seen": "2027-01-02T07:59:49+00:00",
+   "relevance": "high",
+   "keywords": "IIEST, Shibpur",
+   "baseline": 0
+  },
+  {
+   "id": "fa8dc1620c11ae93",
+   "source": "Google News — BESU / BE College",
+   "category": "News",
+   "title": "Cusat all set to be upgraded to IIEST - The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUVveTNCNVVQVDc5b2VSOUZITHoxdVZZRWYxS1RrUmFGQ3JNQnlpNVJZOEJmdFE5VDVnbmh4eXc1ZG9iMWdYZXMtN19sSl9sYjNoLTJrVHRmRzZrUDhpNnUxd3NzR1RuN0V4VEhHczNRaTJQUm55U1NQSTJUV3FFZlZ1RGNkTFUyZFcwWl95WEJKek9UMmpseWdTWmVtSkVKWHNSbW94aHNabWfSAbgBQVVfeXFMUHExMF9yZDBwV0p2bUIta1FTM1hLNkkzNXR0NTZGUlFNSnlkNWsyRzZ1aEJSQVU4S3ZGa3R4SGlaTGF1dWl5MVdNWjNsd2RhNW0zdmJJOHlXQmVvYVFrRlhUUDJ4bGdTcThuYWhrQWR2R2FRMXBNYjNKZ2NjWmJaWFpCYkxvYkJhZm9tbU1rTnVXS21zaDhqdEs1QnlHY1hoSzFmU2Y5anQ4ODJteWl4VmppTzJzT2ZPcQ?oc=5",
+   "summary": "Cusat all set to be upgraded to IIEST The New Indian Express",
+   "extra": null,
+   "published": "2012-07-03T07:00:00+00:00",
+   "first_seen": "2027-01-02T07:59:49+00:00",
+   "relevance": "high",
+   "keywords": "IIEST",
+   "baseline": 0
+  },
   {
    "id": "5b29ca34edff665a",
    "source": "Google News — IIEST Shibpur",
@@ -6139,8 +6181,8 @@
    "name": "JoSAA — Website",
    "category": "Admissions",
    "url": "https://josaa.nic.in/",
-   "last_run": "2027-01-02T01:24:33+00:00",
-   "last_ok": "2027-01-02T01:24:33+00:00",
+   "last_run": "2027-01-02T08:00:00+00:00",
+   "last_ok": "2027-01-02T08:00:00+00:00",
    "last_error": null,
    "last_count": 23
   },
@@ -6148,8 +6190,8 @@
    "name": "IIEST — Careers / Recruitment",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Careers/",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6157,8 +6199,8 @@
    "name": "IIEST — Homepage",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6166,8 +6208,8 @@
    "name": "IIEST — Notices",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Notices/",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 3
   },
@@ -6175,8 +6217,8 @@
    "name": "IIEST — Tenders",
    "category": "IIEST Website",
    "url": "https://www.iiests.ac.in/IIEST/Tenders/",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 35
   },
@@ -6184,7 +6226,7 @@
    "name": "AICTE — Website",
    "category": "MoE / Govt",
    "url": "https://www.aicte-india.org/",
-   "last_run": "2027-01-02T01:24:33+00:00",
+   "last_run": "2027-01-02T08:00:00+00:00",
    "last_ok": null,
    "last_error": "HTTPSConnectionPool(host='www.aicte-india.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.aicte-india.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
    "last_count": null
@@ -6193,8 +6235,8 @@
    "name": "Google News — Lok Sabha / Rajya Sabha questions on IIEST",
    "category": "MoE / Govt",
    "url": "https://news.google.com/rss/search?q=IIEST+%28Parliament+OR+%22Lok+Sabha%22+OR+%22Rajya+Sabha%22+OR+Ministry%29&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2027-01-02T01:24:33+00:00",
-   "last_ok": "2027-01-02T01:24:33+00:00",
+   "last_run": "2027-01-02T08:00:00+00:00",
+   "last_ok": "2027-01-02T08:00:00+00:00",
    "last_error": null,
    "last_count": 50
   },
@@ -6202,7 +6244,7 @@
    "name": "Ministry of Education — Website",
    "category": "MoE / Govt",
    "url": "https://www.education.gov.in/",
-   "last_run": "2027-01-02T01:24:32+00:00",
+   "last_run": "2027-01-02T07:59:59+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.education.gov.in/",
    "last_count": null
@@ -6211,7 +6253,7 @@
    "name": "PIB — Ministry of Education releases",
    "category": "MoE / Govt",
    "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-   "last_run": "2027-01-02T01:24:31+00:00",
+   "last_run": "2027-01-02T07:59:59+00:00",
    "last_ok": null,
    "last_error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
    "last_count": null
@@ -6220,8 +6262,8 @@
    "name": "UGC — Website",
    "category": "MoE / Govt",
    "url": "https://www.ugc.gov.in/",
-   "last_run": "2027-01-02T01:24:32+00:00",
-   "last_ok": "2027-01-02T01:24:32+00:00",
+   "last_run": "2027-01-02T07:59:59+00:00",
+   "last_ok": "2027-01-02T07:59:59+00:00",
    "last_error": null,
    "last_count": 111
   },
@@ -6229,8 +6271,8 @@
    "name": "Google News — NIRF",
    "category": "NIRF",
    "url": "https://news.google.com/rss/search?q=NIRF+ranking&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -6238,8 +6280,8 @@
    "name": "NIRF — Homepage",
    "category": "NIRF",
    "url": "https://www.nirfindia.org/",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 4
   },
@@ -6247,8 +6289,8 @@
    "name": "Google News — BESU / BE College",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22Bengal+Engineering+and+Science+University%22+OR+%22BE+College+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 13
   },
@@ -6256,17 +6298,17 @@
    "name": "Google News — IIEST (Bengali)",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%AA%E0%A7%81%E0%A6%B0+IIEST&hl=bn&gl=IN&ceid=IN:bn",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
-   "last_count": 66
+   "last_count": 67
   },
   {
    "name": "Google News — IIEST Shibpur",
    "category": "News",
    "url": "https://news.google.com/rss/search?q=%22IIEST%22+OR+%22IIEST+Shibpur%22&hl=en-IN&gl=IN&ceid=IN:en",
-   "last_run": "2027-01-02T01:24:21+00:00",
-   "last_ok": "2027-01-02T01:24:21+00:00",
+   "last_run": "2027-01-02T07:59:49+00:00",
+   "last_ok": "2027-01-02T07:59:49+00:00",
    "last_error": null,
    "last_count": 100
   },
@@ -6274,7 +6316,7 @@
    "name": "Reddit — IIEST mentions elsewhere",
    "category": "Reddit",
    "url": "https://www.reddit.com/search.json?q=IIEST+OR+%22IIEST+Shibpur%22&sort=new&limit=50",
-   "last_run": "2027-01-02T01:24:46+00:00",
+   "last_run": "2027-01-02T08:00:13+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
@@ -6283,7 +6325,7 @@
    "name": "r/IIEST — new posts",
    "category": "Reddit",
    "url": "https://www.reddit.com/r/IIEST/new.json?limit=50",
-   "last_run": "2027-01-02T01:24:46+00:00",
+   "last_run": "2027-01-02T08:00:13+00:00",
    "last_ok": null,
    "last_error": "HTTP 429",
    "last_count": null
